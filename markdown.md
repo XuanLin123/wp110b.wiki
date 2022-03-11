@@ -1,6 +1,6 @@
-# That is so funny! :joy:
+# That is so funny! 🍰 :
 
-## 二级標題
+## 🍔 :
 
 段落以空白行分隔。
 
@@ -35,9 +35,9 @@
 本網誌修改自維基百科 
 
 ```
-# That is so funny! :joy:
+# That is so funny! 🍰 :
 
-## 二级標題
+## 🍔 :
 
 段落以空白行分隔。
 
