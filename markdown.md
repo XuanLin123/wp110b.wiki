@@ -1,3 +1,4 @@
+That is so funny! :joy:
 Welcome to the wp110b wiki!
 # 一级標題
 
