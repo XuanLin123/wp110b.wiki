@@ -2,7 +2,7 @@
 
 ## 🍔 
 
-段落以空白行分隔。:cake:
+段落以空白行分隔。
 
 行末兩個空格  産生斷行。
 
@@ -35,9 +35,9 @@
 本網誌修改自維基百科 
 
 ```
-# That is so funny! :cake 
+# That is so funny! :cake:
 
-## :hamburger
+## :hamburger:
 
 段落以空白行分隔。
 
